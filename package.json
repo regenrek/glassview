@@ -20,7 +20,7 @@
     "capture:url": "node scripts/capture-url.mjs"
   },
   "dependencies": {
-    "alchemy": "0.93.12"
+    "alchemy": "0.94.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260509.1",
